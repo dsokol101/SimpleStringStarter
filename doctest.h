@@ -14,9 +14,8 @@
 // https://github.com/doctest/doctest/blob/master/doc/markdown/readme.md
 //
 // =================================================================================================
-// =================================================================================================
-// =================================================================================================
-//
+
+
 // The library is heavily influenced by Catch - https://github.com/catchorg/Catch2
 // which uses the Boost Software License - Version 1.0
 // see here - https://github.com/catchorg/Catch2/blob/master/LICENSE.txt
