@@ -1,4 +1,4 @@
-Lab 9 -- SimpleString class
+Lab 8 -- SimpleString class
 
 The SimpleString class has a pointer in it and thus needs special member functions.
 

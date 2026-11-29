@@ -1,3 +1,4 @@
+// Lab on Special Member Functions
 #ifndef SIMPLESTRING_H
 #define SIMPLESTRING_H
 #include <iostream> // for std::cout
